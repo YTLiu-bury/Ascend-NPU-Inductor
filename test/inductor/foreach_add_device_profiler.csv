@@ -1,0 +1,7 @@
+﻿case,config,launches_per_call,device_kernel_sum_us,device_span_us
+small_128x2K_fp16,orig,8.0,33.1,388.4
+large_128x196K_bf16,orig,8.0,75.5,1335.2
+small_128x2K_fp16,pta64,2.0,10.1,313.9
+large_128x196K_bf16,pta64,2.0,39.7,1204.3
+small_128x2K_fp16,pta128,1.0,5.6,574.9
+large_128x196K_bf16,pta128,1.0,32.1,813.7
